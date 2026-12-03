@@ -1,4 +1,17 @@
 export interface SiteContent {
+  photos: {
+    heading: string;
+    intro: string;
+    button: string;
+    uploading: string;
+    uploadError: string;
+    loadError: string;
+    photoAlt: string;
+    videoAlt: string;
+    tooBig: string;
+    waitHint: string;
+    more: string;
+  };
   nav: {
     heading: string;
     items: Array<{ id: string; label: string }>;

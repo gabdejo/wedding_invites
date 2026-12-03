@@ -1,6 +1,19 @@
 import type { SiteContent } from "./types";
 
 const en: SiteContent = {
+  photos: {
+    heading: "Photos and videos",
+    intro: "Thank you for joining us! Share the photos and videos you took at the wedding.",
+    button: "Upload photos and videos",
+    uploading: "Uploading",
+    uploadError: "Some files could not be uploaded. Please try again.",
+    loadError: "We could not load the gallery.",
+    photoAlt: "Wedding photo",
+    more: "Load more",
+    videoAlt: "Wedding video",
+    tooBig: "Some videos are over 1000 MB and were not uploaded.",
+    waitHint: "After choosing your files, your phone may take a moment to prepare them. Keep this page open.",
+  },
   nav: {
     heading: "Menu",
     items: [
